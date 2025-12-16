@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\views\\dashboard\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\views\\dashboard\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\filters\\sessionauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\filters\\sessionauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\webapp - chatbot\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|c:\\users\\micha\\source\\repos\\webapp - chatbot\\webapp - chatbot\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D03A4FE0-775E-40AE-A448-A5EA86FE6914}|WebApp - Chatbot\\WebApp - Chatbot.csproj|solutionrelative:webapp - chatbot\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApp - Chatbot\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T11:25:22.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Web.config",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Web.config",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Web.config",
+              "RelativeToolTip": "WebApp - Chatbot\\Web.config",
+              "ViewState": "AQIAACEAAAAAAAAAAAAuwDEAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-18T11:17:14.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Views\\Web.config",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Views\\Web.config",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Views\\Web.config",
+              "RelativeToolTip": "WebApp - Chatbot\\Views\\Web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-04-18T11:16:59.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SessionAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Filters\\SessionAuthorizeAttribute.cs",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Filters\\SessionAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Filters\\SessionAuthorizeAttribute.cs",
+              "RelativeToolTip": "WebApp - Chatbot\\Filters\\SessionAuthorizeAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T10:46:51.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApp - Chatbot\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-18T10:35:57.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "WebApp - Chatbot\\Controllers\\DashboardController.cs",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAQwHQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T10:35:35.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "chat.cshtml",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Views\\Dashboard\\chat.cshtml",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Views\\Dashboard\\chat.cshtml",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Views\\Dashboard\\chat.cshtml",
+              "RelativeToolTip": "WebApp - Chatbot\\Views\\Dashboard\\chat.cshtml",
+              "ViewState": "AQIAADAAAAAAAAAAAAAAAGAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-18T10:34:42.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApp - Chatbot\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\micha\\source\\repos\\WebApp - Chatbot\\WebApp - Chatbot\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApp - Chatbot\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAiwDkAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T10:14:13.192Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

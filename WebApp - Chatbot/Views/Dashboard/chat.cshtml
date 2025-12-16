@@ -1,0 +1,96 @@
+﻿@{
+    ViewBag.Title = "Chat";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Ask Your Data Assistant</h2>
+
+<!-- Upload CSV -->
+<form method="post" enctype="multipart/form-data" action="/Dashboard/Upload" onsubmit="showUploadLoading()">
+    <label for="file">Upload CSV:</label><br />
+    <input type="file" name="file" id="file" required />
+    <br /><br />
+    <input type="submit" value="Upload CSV" />
+</form>
+
+<div id="uploadLoading" style="display:none; margin-top: 10px; font-weight: bold; color: blue;">
+    ⏳ Uploading file... please wait.
+</div>
+
+@if (ViewBag.UploadStatus != null)
+{
+    <div style="color: darkgreen; font-weight: bold; margin-top: 10px;">
+        @ViewBag.UploadStatus
+    </div>
+}
+
+<hr />
+
+<!-- Ask Query -->
+<form method="post" action="/Dashboard/Ask" onsubmit="showQueryLoading()">
+    <label for="query">Ask a question:</label><br />
+    <input type="text" name="query" id="query" style="width: 400px;" required />
+    <br /><br />
+    <input type="submit" value="Ask" />
+</form>
+
+<div id="queryLoading" style="display:none; margin-top: 10px; font-weight: bold; color: blue;">
+    🤖 Thinking... getting insights.
+</div>
+
+@if (ViewBag.Result != null)
+{
+    try
+    {
+        var json = Newtonsoft.Json.Linq.JObject.Parse(ViewBag.Result.ToString());
+        <div style="background-color: #f0f0f0; padding: 15px; border-radius: 8px; max-width: 700px; margin-top: 20px;">
+            <p><strong>You:</strong> @json["query"]</p>
+            <p><strong>Bot:</strong> @json["insight"]</p>
+        </div>
+
+        if (json["results"] != null && json["results"].HasValues)
+        {
+            var firstRow = json["results"][0] as Newtonsoft.Json.Linq.JObject;
+            <h4 style="margin-top: 20px;">Results:</h4>
+            <table border="1" cellpadding="6" style="border-collapse: collapse; margin-top: 10px; max-width: 700px;">
+                <thead>
+                    <tr>
+                        @foreach (var col in firstRow.Properties())
+                        {
+                            <th>@col.Name</th>
+                        }
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var row in json["results"])
+                    {
+                        <tr>
+                            @foreach (var col in row)
+                            {
+                                <td>@col.First</td>
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    }
+    catch
+    {
+        <div style="color: red; margin-top: 15px;">
+            <strong>Error parsing response:</strong> @ViewBag.Result
+        </div>
+    }
+}
+
+@section scripts {
+    <script type="text/javascript">
+        function showUploadLoading() {
+            document.getElementById("uploadLoading").style.display = "block";
+        }
+
+        function showQueryLoading() {
+            document.getElementById("queryLoading").style.display = "block";
+        }
+    </script>
+}
